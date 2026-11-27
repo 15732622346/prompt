@@ -8,7 +8,7 @@
 
 代码修改完成后，默认只做静态检查，然后停止。
 
-除非用户明确要![alt text](image.png)，否则不要执行：
+除非用户明确要求，否则不要执行：
 
 ```text
 1. 不运行 Maven、Gradle、npm、pnpm 等编译、构建或测试命令。
@@ -689,7 +689,7 @@ flowCustomBatchAudit    partitionCustomAudit  flowTask       enabled = 1
 修正 SQL：
 
 ```sql
-UPDATE agent_task_config![alt text](image.png)
+UPDATE agent_task_config
 SET enabled = 0
 WHERE agent_id = 55
   AND code = 'splitCustomAudit'
